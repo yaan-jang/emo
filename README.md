@@ -78,13 +78,3 @@ python predict.py --config=default_config.yml --kind=ECN --params=checkpoints/EC
 ## ⚖️ License
 
 This repository is licensed under the **Apache License 2.0**. See [LICENSE](LICENSE) for details.
-
----
-
-## 🔬 Citation
-
-If you use this repository in your research, please cite:
-
-```text
-Your Name, et al., "Protein Function Prediction Using Deep Learning", Nature Machine Intelligence (Year)
-```
